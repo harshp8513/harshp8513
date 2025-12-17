@@ -88,12 +88,6 @@ I’ve worked across multiple product domains, including:
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=dark)
-
----
-
 ## 📫 Let’s Connect
 
 * ✉️ Email: [dev.harsh2502@gmail.com](mailto:dev.harsh2502@gmail.com)
